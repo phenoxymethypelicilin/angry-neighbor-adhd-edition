@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bhu0y13fqavx4"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_h6wey"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_dmkri"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jyi5m"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" unique_id=525768626]
+transform = Transform3D(453.85678, 0, 0, 0, 1, 0, 0, 0, 155.88368, 0, 0, 0)
+mesh = SubResource("BoxMesh_h6wey")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=607035975]
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0, 0)
+physics_material_override = SubResource("PhysicsMaterial_dmkri")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1661732735]
+transform = Transform3D(1.0009444, 0, 0, 0, -6.701892e-06, 0.18067637, 0, -0.9835624, -5.066347e-11, -0.0011127753, 1.0765686, 0.0059562325)
+shape = SubResource("BoxShape3D_jyi5m")

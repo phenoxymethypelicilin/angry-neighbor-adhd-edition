@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://hr87p6og0y3e"]
+
+[ext_resource type="Script" uid="uid://c34vlnt18cq4c" path="res://character_body_3d.gd" id="1_hqtel"]
+[ext_resource type="Script" uid="uid://44vbt7fm7yfe" path="res://mesh_instance_3d.gd" id="2_sweqy"]
+[ext_resource type="Script" uid="uid://cw6bf3nfjexwx" path="res://camera_3d.gd" id="4_1jxqw"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_4x5g8"]
+
+[sub_resource type="Sky" id="Sky_i3pqv"]
+sky_material = SubResource("ProceduralSkyMaterial_4x5g8")
+
+[sub_resource type="Environment" id="Environment_b3b2x"]
+background_mode = 2
+sky = SubResource("Sky_i3pqv")
+
+[sub_resource type="CameraAttributesPhysical" id="CameraAttributesPhysical_dmkri"]
+
+[sub_resource type="Compositor" id="Compositor_jyi5m"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_dmkri"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_i3pqv"]
+radius = 0.39257813
+height = 1.559021
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=996219737]
+script = ExtResource("1_hqtel")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=194413357 node_paths=PackedStringArray("player")]
+transform = Transform3D(0.99936116, -0.02196436, 0.028194921, 0.020412706, 0.99832207, 0.054188523, -0.029337827, -0.053578366, 0.99813265, -0.014789581, 0.5560112, -0.42373097)
+environment = SubResource("Environment_b3b2x")
+attributes = SubResource("CameraAttributesPhysical_dmkri")
+compositor = SubResource("Compositor_jyi5m")
+current = true
+fov = 90.0
+script = ExtResource("4_1jxqw")
+player = NodePath("..")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=521354003]
+transform = Transform3D(0.76085943, 0, 0, 0, 0.7482037, 0, 0, 0, 0.78637445, 0, 0, -0.11389732)
+mesh = SubResource("CapsuleMesh_dmkri")
+script = ExtResource("2_sweqy")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=504757307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0054626465, -0.11446679)
+shape = SubResource("CapsuleShape3D_i3pqv")

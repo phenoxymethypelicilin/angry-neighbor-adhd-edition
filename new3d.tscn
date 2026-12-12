@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://8nt88e0f36w2"]
+
+[ext_resource type="PackedScene" uid="uid://8nt88e0f36w2" path="res://new3d.tscn" id="1_8gexx"]
+
+[node name="Node3D" unique_id=780083280 instance=ExtResource("1_8gexx")]

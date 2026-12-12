@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://i5nv6t8ff327"]
+
+[ext_resource type="Material" uid="uid://5ged756l5pxo" path="res://addons/road-generator/resources/ground.tres" id="1_7kijt"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_dmkri"]
+size = Vector3(3.803955, 1, 2.513916)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7kijt"]
+size = Vector3(3.803955, 1, 2.513916)
+
+[node name="Node3D" type="Node3D" unique_id=947056401]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=439054849]
+transform = Transform3D(7.391, 0, 0, 0, 0.989, 0, 0, 0, 10.139, -5.4719744, 0, -3.1523476)
+material_override = ExtResource("1_7kijt")
+mesh = SubResource("BoxMesh_dmkri")
+
+[node name="staticbody3D" type="StaticBody3D" parent="MeshInstance3D" unique_id=315241772]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/staticbody3D" unique_id=769336012]
+shape = SubResource("BoxShape3D_7kijt")

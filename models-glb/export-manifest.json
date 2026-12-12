@@ -1,0 +1,14 @@
+{
+  "schema": "extractunitypackage-bulk-export-v1",
+  "buildId": "f8e47f838bf5",
+  "mode": "shared-textures",
+  "part": 1,
+  "files": [
+    {
+      "source": "Assets/Winston/Meshes/Winston.fbx",
+      "output": "Assets/Winston/Meshes/Winston.glb",
+      "textures": "shared",
+      "externalizedImages": 14
+    }
+  ]
+}

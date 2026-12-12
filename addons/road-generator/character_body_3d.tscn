@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dqhaew53cpuly"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_b3b2x"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_dmkri"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_dmkri"]
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=755749237]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=2031869888]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.17976856, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=228348630]
+shape = SubResource("CapsuleShape3D_b3b2x")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1363842558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49421072, -0.39746857)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1357221815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.17976856, 0)
+mesh = SubResource("CapsuleMesh_dmkri")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2044152222]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.17976856, 0)
+shape = SubResource("CapsuleShape3D_dmkri")
